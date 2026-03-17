@@ -18,6 +18,8 @@ import "../code/formatter.js" as Formatter
 RowLayout {
     id: delegate
 
+    Kirigami.Theme.inherit: true
+
     property string sensorName
     property int sensorUnit
 

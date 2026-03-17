@@ -14,6 +14,9 @@ import org.kde.ksvg as KSvg
 MouseArea {
     id: compactRepresentation
 
+    Kirigami.Theme.colorSet: Kirigami.Theme.Header
+    Kirigami.Theme.inherit: false
+
     property bool wasExpanded: false
     property int pressedSensor: -1
 

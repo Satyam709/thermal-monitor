@@ -15,6 +15,8 @@ import "../code/formatter.js" as Formatter
 ColumnLayout {
     id: delegate
 
+    Kirigami.Theme.inherit: true
+
     property string sensorName
     property int sensorUnit
 
@@ -29,6 +31,15 @@ ColumnLayout {
     property double fontScale: Plasmoid.configuration.fontScale
 
     spacing: 0
+
+    Component.onCompleted: {
+        console.log("[ThermalMonitor DEBUG] colorSet:", Kirigami.Theme.colorSet);
+        console.log("[ThermalMonitor DEBUG] inherit:", Kirigami.Theme.inherit);
+        console.log("[ThermalMonitor DEBUG] textColor:", Kirigami.Theme.textColor);
+        console.log("[ThermalMonitor DEBUG] backgroundColor:", Kirigami.Theme.backgroundColor);
+        console.log("[ThermalMonitor DEBUG] highlightColor:", Kirigami.Theme.highlightColor);
+        console.log("[ThermalMonitor DEBUG] disabledTextColor:", Kirigami.Theme.disabledTextColor);
+    }
 
     PlasmaComponents.Label {
         id: primaryLabel

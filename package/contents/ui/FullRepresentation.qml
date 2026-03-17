@@ -13,6 +13,10 @@ import org.kde.kirigami as Kirigami
 
 PlasmaExtras.Representation {
     id: fullRepresentation
+
+    Kirigami.Theme.colorSet: Kirigami.Theme.View
+    Kirigami.Theme.inherit: false
+
     Layout.preferredWidth: Layout.minimumWidth
     Layout.preferredHeight: Layout.minimumHeight
     Layout.minimumWidth: Kirigami.Units.gridUnit * 16
